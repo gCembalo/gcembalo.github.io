@@ -15,11 +15,13 @@ layout: default
 <div id="main" role="main">
 {% include sidebar.html %}
 
-  <div class="note-entry">
+  <div class="archive">
     {% unless page.header.overlay_color or page.header.overlay_image %}
       <h3 class="page__title">{{ page.title }}</h3>
     {% endunless %}
-    {{ content }}
+    <div class="note-entry">
+      {{ content }}
+    </div>
   </div>
 
 </div>
