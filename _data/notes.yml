@@ -35,6 +35,7 @@ sections:
 
       - id: qm2
         title: Quantum Mechanics 2
+        level: BSc
         lang: IT
         updated: 2024-06-17
         url: /files/lecturenotes/MQ2.pdf
@@ -48,6 +49,7 @@ sections:
     courses:
       - id: iqft
         title: Introduction to Quantum Field Theory
+        level: MSc
         lang: IT
         updated: 2025-12-03
         url: /files/lecturenotes/IQFT.pdf
@@ -69,6 +71,7 @@ sections:
 
       - id: fqft
         title: Foundations of Quantum Field Theory
+        level: MSc
         lang: IT
         updated: 2026-04-09
         url: /files/lecturenotes/FQFT.pdf
@@ -107,9 +110,14 @@ sections:
         links:
           - label: Nebbia notes (index)
             url: /files/exercises/AQFT/CTC_index.pdf
+          - label: Exam project
+            url: /files/lecturenotes/AQFT_presentation.pdf
+          - label: Mellin-Barnes representation
+            url: /files/lecturenotes/AQFT_MBrep.pdf
 
       - id: fif
         title: Phenomenology of Fundamental Interactions
+        level: MSc
         lang: IT
         updated: 2026-06-23
         url: /files/lecturenotes/FIF.pdf
@@ -132,6 +140,7 @@ sections:
 
       - id: p1
         title: Elementary Particle 1
+        level: MSc
         lang: IT
         updated: 2026-12-15
         url: /files/lecturenotes/P1.pdf
@@ -149,6 +158,7 @@ sections:
     courses:
       - id: gr
         title: General Relativity
+        level: MSc
         lang: IT
         updated: 2026-11-05
         url: /files/lecturenotes/RG.pdf
@@ -165,6 +175,7 @@ sections:
 
       - id: cosmology
         title: Cosmology
+        level: MSc
         lang: ENG
         updated: 2026-09-01
         soon: true
@@ -174,6 +185,7 @@ sections:
 
       - id: cft
         title: Conformal Field Theory and Anomalies
+        level: MSc
         lang: ENG
         updated: 2026-12-15
         url: /files/lecturenotes/CFT.pdf
@@ -185,6 +197,7 @@ sections:
 
       - id: sugra
         title: Supergravity and AdS/CFT Correspondence
+        level: MSc
         lang: ENG
         updated: 2026-12-15
         url: /files/lecturenotes/Sugra.pdf
@@ -199,6 +212,7 @@ sections:
     courses:
       - id: ms
         title: Statistical Mechanics
+        level: MSc
         lang: IT
         updated: 2026-01-19
         url: /files/lecturenotes/MS.pdf
@@ -215,6 +229,7 @@ sections:
 
       - id: cm
         title: Condensed Matter Physics
+        level: MSc
         lang: IT
         updated: 2026-09-12
         url: /files/lecturenotes/CM.pdf
@@ -241,6 +256,7 @@ sections:
 
       - id: mmf2
         title: Mathematical Methods for Physics 2
+        level: BSc
         lang: IT
         updated: 2024-01-22
         url: /files/lecturenotes/MMF2.pdf
@@ -293,6 +309,7 @@ sections:
     courses:
       - id: graspa
         title: GraSPA 2026 Summer School presentation
+        level: BSc
         lang: ENG
         updated: 2026-07-21
         url: /files/lecturenotes/GraSPA2026_presentation.pdf
@@ -300,20 +317,6 @@ sections:
           Beamer presentation of my BSc thesis at the GraSPA 2026 summer school in
           Annecy: *Scattering process for Dark Matter particle and Sommerfeld
           enhancement role*.
-
-      - id: aqft-project
-        title: Advanced QFT exam project
-        lang: ENG
-        url: /files/lecturenotes/AQFT_presentation.pdf
-        desc: >-
-          My notes about the exam project for the MSc course *Advanced Quantum
-          Field Theory*.
-
-      - id: mb
-        title: Mellin-Barnes representation
-        url: /files/lecturenotes/AQFT_MBrep.pdf
-        desc: >-
-          Personal study notes on the Mellin-Barnes representation.
 
   - id: handwritten
     title: Handwritten Notes
