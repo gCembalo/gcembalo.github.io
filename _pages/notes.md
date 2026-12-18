@@ -11,7 +11,7 @@ author_profile: true
 .notes-table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
 .notes-table th, .notes-table td { padding: 0.35em 0.6em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--global-border-color, #ddd); }
 .notes-table thead th { border-bottom: 2px solid var(--global-border-color, #ddd); }
-.notes-table .notes-section-row th { padding-top: 1em; font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.75; }
+.notes-table .notes-section-row th { text-align: center; padding-top: 1em; font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.75; }
 .notes-table .soon { opacity: 0.6; font-style: italic; }
 .note-entry { margin-bottom: 1.8em; }
 .note-entry h3 { margin-bottom: 0.2em; }
