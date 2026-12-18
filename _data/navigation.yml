@@ -17,6 +17,9 @@ main:
   - title: "Formulary"
     url: /formulary/
 
+  - title: "Tutoring"
+    url: /tutoring/
+
   # - title: "Teaching"
   #   url: /teaching/  
 
