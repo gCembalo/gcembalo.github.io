@@ -68,6 +68,8 @@ sections:
         links:
           - label: Complements
             url: /files/lecturenotes/ComplIQFT.pdf
+          - label: Exercises
+            url: /files/exercises/IQFTes.pdf
 
       - id: fqft
         title: Foundations of Quantum Field Theory
@@ -90,6 +92,8 @@ sections:
           Largely inspired by the lectures and by E. Chiarotto's notes (Telegram
           channel), almost entirely rewritten for the 2025-2026 lectures.
         links:
+          - label: Exercises
+            url: /exercises/22-FQFT.html
           - label: Complements
             url: /files/lecturenotes/ComplFQFT.pdf
           - label: References
@@ -114,6 +118,8 @@ sections:
             url: /files/lecturenotes/AQFT_presentation.pdf
           - label: Mellin-Barnes representation
             url: /files/lecturenotes/AQFT_MBrep.pdf
+          - label: Exercises
+            url: /exercises/23-AQFT.html
 
       - id: fif
         title: Phenomenology of Fundamental Interactions
@@ -133,6 +139,8 @@ sections:
           Nason and Salam. The Introduction to QFT, Foundations of QFT and
           Advanced QFT courses are important background.
         links:
+          - label: Exercises
+            url: /exercises/24-FIF.html
           - label: QCD notes (appendix)
             url: /files/exercises/FIF/QCDnotes.pdf
           - label: Mathematica notebooks
@@ -152,6 +160,9 @@ sections:
         refs: >-
           Inspired by the lectures and by the notes of G. Alberto, L. De Lillo and
           L. Visca (Telegram channel).
+        links:
+          - label: Exercises
+            url: /exercises/30-P1.html
 
   - id: gravity
     title: Gravitation, Cosmology and Strings
@@ -226,6 +237,8 @@ sections:
         links:
           - label: Appendix (renormalization group)
             url: /files/lecturenotes/MSgr.pdf
+          - label: Exercises
+            url: /files/exercises/MSes.pdf
 
       - id: cm
         title: Condensed Matter Physics
