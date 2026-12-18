@@ -1,0 +1,23 @@
+{%- comment -%}
+Renders one entry in the "notes" style.
+Usage: {% include note-entry.html entry=ITEM %}   (optionally upd=DATE)
+ITEM can be an item of _data/notes.yml or a document of a collection:
+  url      title link (for a collection document it is the page itself)
+  title, level, lang, updated, soon, warning, desc, links, refs
+{%- endcomment -%}
+{%- assign c = include.entry -%}
+{%- assign upd = include.upd | default: c.updated -%}
+{%- assign anchor = c.slug | default: c.id -%}
+<div class="note-entry" id="{{ anchor }}">
+<h3>{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+<p class="note-meta">
+{%- if c.level %}<span class="note-badge">{{ c.level }}</span>{% endif -%}
+{%- if c.lang %}<span class="note-badge">{{ c.lang | upcase }}</span>{% endif -%}
+{%- if upd %}<span class="note-badge">Last update: {{ upd | date: "%B %-d, %Y" }}</span>{% endif -%}
+{%- if c.soon %}<span class="note-badge">coming soon</span>{% endif -%}
+</p>
+{% if c.warning %}<p class="note-warning"><strong>{{ c.warning }}</strong></p>{% endif %}
+{{ c.desc | markdownify }}
+{% if c.links %}<p class="note-links">links: {% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+{% if c.refs %}<p class="note-badge">References and credits: {{ c.refs | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
+</div>
