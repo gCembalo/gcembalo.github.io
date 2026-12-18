@@ -79,9 +79,9 @@ I collect all my lecture notes on this page. The notes are grouped by topic: sta
 </p>
 {% if c.warning %}<p class="note-warning"><strong>{{ c.warning }}</strong></p>{% endif %}
 {{ c.desc | markdownify }}
-{% if c.links %}<p class="note-links">{% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
-{% if c.refs %}<details><summary>References and credits</summary>
-{{ c.refs | markdownify }}
+{% if c.links %}<p class="note-links">links: {% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+{% if c.refs %}<h4>References and credits</h4>
+{{ c.refs | markdownify }}{% endif %}
 </details>{% endif %}
 </div>
 {% endfor %}
