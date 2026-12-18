@@ -25,13 +25,9 @@ sections:
         updated: 2025-06-08
         url: /files/lecturenotes/MQ1.pdf
         desc: >-
-          First Quantum Mechanics course of the bachelor's degree. It includes
-          the exercises section, a chapter on the composition of angular momenta,
-          one on the density matrix, and a quick formula sheet at the end.
+          This is the first Quantum Mechanics course of the bachelor's degree. It covers all the introductory and basic topics, and also includes the exercises section, a chapter on the composition of angular momenta, one on the density matrix, and a quick formula sheet at the end (I made a list of recommended exercises taken from the exercise book).
         refs: >-
-          Mostly Griffiths; Rossetti is also a fantastic book, although with a
-          somewhat old-fashioned approach. All the images are taken from the
-          professor's notes.
+          During the course, *Griffiths* was mostly followed, but for some topics it was necessary to use other textbooks (listed at the end). A fantastic book in many respects is *Rossetti* (although it has a somewhat old-fashioned approach). All the images included are taken from the professor's notes.
 
       - id: qm2
         title: Quantum Mechanics 2
@@ -40,9 +36,7 @@ sections:
         updated: 2024-06-17
         url: /files/lecturenotes/MQ2.pdf
         desc: >-
-          Postulates of QM, path integrals, the WKB semiclassical approximation,
-          scattering theory and entanglement. Only some parts are rewritten neatly;
-          path integrals are included because of their importance in QFT.
+          The course covers, in a first part, all the postulates of QM, followed by the section on path integrals, the WKB semiclassical approximation, scattering theory, and concluding with entanglement. For the sake of brevity, or laziness, since I'm writing these notes at a later time, I haven't rewritten the entire course neatly, but only some parts. I chose to include the path integral formulation given its importance in QFT.
 
   - id: qft
     title: QFT and Particle Physics
@@ -54,17 +48,9 @@ sections:
         updated: 2025-12-03
         url: /files/lecturenotes/IQFT.pdf
         desc: >-
-          First part of the QFT sequence, continued by Foundations of QFT. It
-          covers the whole introductory part of the subject, including a group
-          theory chapter. The index is at the end of the notes.
+          This course should be seen as the first part of a course on QFT, continued by the *Foundations of QFT* course and *Advanced QFT*. In this course we cover the entire introductory part of the subject. It might be useful to look at the complements notes or the calculations file.
         refs: >-
-          Besides the professor's notes: Peskin & Schroeder
-          ([book page](https://physics.weber.edu/schroeder/qftbook.html),
-          [exercise solutions](https://zzxianyu.com/wp-content/uploads/2017/01/peskin_problems.pdf),
-          [errata](http://www.ift.uni.wroc.pl/~blaschke/vorles/QFT-err.pdf)) and
-          Srednicki. Lancaster & Blundell is not very technical, but it was
-          fundamental for the conceptual part. For group theory: the professor's
-          material and Schwichtenberg's textbook.
+          Besides the professor's notes: Peskin & Schroeder ([book page](https://physics.weber.edu/schroeder/qftbook.html), [exercise solutions](https://zzxianyu.com/wp-content/uploads/2017/01/peskin_problems.pdf), [errata](http://www.ift.uni.wroc.pl/~blaschke/vorles/QFT-err.pdf)) and Srednicki. Lancaster & Blundell is not very technical, but it was fundamental for the conceptual part. For group theory: the professor's material and Schwichtenberg's textbook.
         links:
           - label: Complements
             url: /files/lecturenotes/ComplIQFT.pdf
@@ -78,19 +64,9 @@ sections:
         updated: 2026-04-09
         url: /files/lecturenotes/FQFT.pdf
         desc: >-
-          Second part of the QFT sequence; many concepts from the introductory
-          course are taken for granted. The exercises section collects general
-          calculations, a few past exams (with likely errors) and the 2-to-2
-          processes suggested for the written exam.
+          This is the second part of the QFT sequence; many concepts from the introductory course are taken for granted. In the exercises section I have collected some general calculations, a few past exam papers (with likely errors), and all the calculations for the 2-to-2 processes that the professor suggests practicing for the written exam.
         refs: >-
-          The professor provides no material, so textbooks are essential:
-          Iliopoulos (few calculations, very physical), Peskin & Schroeder,
-          Ramond (followed for path integrals), Srednicki, Schwartz. Also
-          recommended: Nastase; Alvarez-Gaumé & Vázquez-Mozo, *An Invitation to
-          Quantum Field Theory* and
-          [*Lectures on Field Theory and the Standard Model*](https://arxiv.org/pdf/2306.08097).
-          Largely inspired by the lectures and by E. Chiarotto's notes (Telegram
-          channel), almost entirely rewritten for the 2025-2026 lectures.
+          The professor provides no material, so textbooks are essential: Iliopoulos (few calculations, very physical), Peskin & Schroeder, Ramond (followed for path integrals), Srednicki, Schwartz. Also recommended: Nastase; Alvarez-Gaumé & Vázquez-Mozo, *An Invitation to Quantum Field Theory* and [*Lectures on Field Theory and the Standard Model*](https://arxiv.org/pdf/2306.08097). Inspired by the lectures and by E. Chiarotto's notes (Telegram channel), almost entirely rewritten for the 2025-2026 lectures.
         links:
           - label: Exercises
             url: /exercises/22-FQFT.html
@@ -106,11 +82,7 @@ sections:
         updated: 2026-07-08
         url: /files/lecturenotes/AQFT.pdf
         desc: >-
-          Third part of the QFT sequence; earlier courses are assumed as prior
-          knowledge. The course is a little confusing at first sight, so the notes
-          integrate M. Nebbia's notes from *Complementi di Teoria di Campi*
-          (Prof.s L. Magnea and G. Passarino). Some exercises are in the exercises
-          section.
+          This is the third part of the QFT sequence; earlier courses are assumed as prior knowledge. The course is a little confusing at first sight, so the notes integrate M. Nebbia's notes from *Complementi di Teoria di Campi* (Prof.s L. Magnea and G. Passarino). Some exercises are in the exercises section.
         links:
           - label: Nebbia notes (index)
             url: /files/exercises/AQFT/CTC_index.pdf
@@ -128,16 +100,12 @@ sections:
         updated: 2026-06-23
         url: /files/lecturenotes/FIF.pdf
         desc: >-
-          Phenomenological construction of the Standard Model. First part:
-          electroweak interactions (Fermi theory, Higgs mechanism and couplings).
-          Second part: QCD (running coupling, asymptotic freedom, IR divergences,
-          jets, deep inelastic scattering, anomaly cancellation). My worked
-          solutions for the exercise of the oral exam are on a dedicated page.
+          This course takes a phenomenological approach to building the Standard Model of elementary particles. First part: electroweak interactions (Fermi theory, Higgs mechanism and couplings). Second part: QCD (running coupling, asymptotic freedom, IR divergences,
+          jets, deep inelastic scattering, anomaly cancellation). My worked solutions for the exercise of the oral exam are on a dedicated page. Typical EW topics: muon decay (Fermi theory and Standard Model), Fermi-theory unitarity violation ($e^- + \nu_e \to e^- + \nu_e$), and the number of light neutrinos. Typical QCD topics: phase-space or cross-section calculations for processes such as $e^+e^- \to q\bar{q}$, $q\bar{q} \to q\bar{q}$, or $gg \to q\bar{q}$ — either as amplitude calculations or phase-space measure computations.
         refs: >-
           Course notes; Ridolfi's and Barbieri's notes; Peskin & Schroeder;
           Ellis-Stirling-Webber (open access via Cambridge); notes by Seymour,
-          Nason and Salam. The Introduction to QFT, Foundations of QFT and
-          Advanced QFT courses are important background.
+          Nason and Salam. Not all the professor's notes are in LaTex, [these](/files/exercises/FIF/QCDnotes.pdf) are an appendix for the notes named QCD notes present in Campusnet page.
         links:
           - label: Exercises
             url: /exercises/24-FIF.html
@@ -153,13 +121,9 @@ sections:
         updated: 2026-12-15
         url: /files/lecturenotes/P1.pdf
         desc: >-
-          History of elementary particles with a very experimental approach. The
-          theory part (Prof. Migliore) is in these notes, the exercises part
-          (Prof. Covarelli) is in the exercises section. References to previous
-          nuclear physics courses are missing.
+          This course aims to trace the entire history of elementary particles with a very experimental approach. The lectures were divided into two parts: the first covers all the theoretical notions taught by Professor Migliore, while the second part covered exercises with Professor Covarelli. Naturally, the theoretical part is what's contained in these notes, while the exercises are in the dedicated section.
         refs: >-
-          Inspired by the lectures and by the notes of G. Alberto, L. De Lillo and
-          L. Visca (Telegram channel).
+          Inspired by the lectures and by the notes of G. Alberto, L. De Lillo and L. Visca (Telegram channel).
         links:
           - label: Exercises
             url: /exercises/30-P1.html
@@ -174,15 +138,9 @@ sections:
         updated: 2026-11-05
         url: /files/lecturenotes/RG.pdf
         desc: >-
-          Standard first course on General Relativity, from a review of Special
-          Relativity to the theory of gravity, with a very physical approach.
-          Preparation for later Cosmology courses.
+          This is a standard first course on General Relativity, from a review of Special Relativity to the theory of gravity, with a very physical approach. This course serves as preparation for later Cosmology courses.
         refs: >-
-          Professor's notes and video lectures on the course page. Textbooks:
-          Weinberg, *Gravitation and Cosmology* (formalism and tensor calculus);
-          Carroll, *Spacetime and Geometry*; Schutz; Einstein's original papers;
-          Lancaster & Blundell, *General Relativity for the Gifted Amateur*.
-          Inspired by M. Robino's notes (Telegram channel).
+          Professor's notes and video lectures on the course page. Textbooks: Weinberg, *Gravitation and Cosmology* (formalism and tensor calculus); Carroll, *Spacetime and Geometry* (mainly for the geometric aspects); Schutz; Einstein's original papers; Lancaster & Blundell, *General Relativity for the Gifted Amateur* (which is not very technical, like its QFT counterpart, but can be useful for more discursive, contextual aspects). These notes are also inspired by M. Robino's notes (Telegram channel).
 
       - id: cosmology
         title: Cosmology
@@ -191,8 +149,9 @@ sections:
         updated: 2026-09-01
         soon: true
         desc: >-
-          First serious introduction to Cosmology, following mostly Baumann (a
-          theoretical and physical approach) and Dodelson.
+          This course should be seen as the first serious introduction to Cosmology, or at least that's how it is for a student who chose theoretical exams during their bachelor's degree and Theoretical Physics as their master's degree track.
+        refs: >-
+          During the course, *Baumann* was mostly followed (although Cosmology is a "newly born" science, it's a good reference text, with a theoretical and physical approach) and *Dodelson*.
 
       - id: cft
         title: Conformal Field Theory and Anomalies
@@ -201,10 +160,9 @@ sections:
         updated: 2026-12-15
         url: /files/lecturenotes/CFT.pdf
         desc: >-
-          Course attended at the Mathematics department. First part on Conformal
-          Field Theory, second part on anomalies in field theories, where QFT
-          knowledge is crucial. Mathematical approach, complementary to the
-          Supergravity and AdS/CFT course.
+          This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, Group Theory, the Path Integral formalism and in general all the courses from the first year in Theoretical Physics are useful. In the first part we focused on *Conformal Field Theory*, which is a topic in part complementary to the other course I attended in the Math department about [Supergravity and CFT/AdS correspondence](/files/lecturenotes/Sugra.pdf); the second part of the course covers Anomalies in Field Theories, and is where the knowledge of QFT become crucial. <br>
+
+          This course has some similar contents to the MSc course *Statistical Field Theory* at Physics Department, but unlike that one, this has a mathematical approach to the subject.
 
       - id: sugra
         title: Supergravity and AdS/CFT Correspondence
@@ -214,9 +172,7 @@ sections:
         url: /files/lecturenotes/Sugra.pdf
         warning: These notes contain a huge amount of errors and have not been revised.
         desc: >-
-          Course attended at the Mathematics department. After some mathematical
-          preliminaries: Supersymmetry, Supergravity, its solutions and related
-          geometry, up to the AdS/CFT correspondence.
+          This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, and General Relativity. This course is in part complementary to the other course I attended at Math department [CFT and Anomalies](/files/lecturenotes/CFT.pdf). After some mathematical preliminaries, the course covered Supersymmetry, followed by Supergravity, its solutions, and the related geometry, up to the AdS/CFT correspondence.
 
   - id: stat
     title: Statistical and Condensed Matter Physics
@@ -225,17 +181,14 @@ sections:
         title: Statistical Mechanics
         level: MSc
         lang: IT
-        updated: 2026-01-19
         url: /files/lecturenotes/MS.pdf
         desc: >-
-          Basic course covering the fundamental concepts of the subject, with some
-          of the exercises assigned during the course (see the exercises section)
-          and a short appendix on the renormalization group.
+          This is a basic Statistical Mechanics course covering all the fundamental concepts of the subject. I have also worked through some of the exercises assigned during the course, which can be found in the exercises section.
         refs: >-
           Professor's notes, L. De Lillo's and A. Amosso's notes (Telegram
           channel). Bibliographic references are on the course page.
         links:
-          - label: Appendix (renormalization group)
+          - label: Renormalization group
             url: /files/lecturenotes/MSgr.pdf
           - label: Exercises
             url: /files/exercises/MSes.pdf
@@ -247,11 +200,9 @@ sections:
         updated: 2026-09-12
         url: /files/lecturenotes/CM.pdf
         desc: >-
-          Introductory course on superfluidity, superconductivity and the quantum
-          Hall effect.
+          This is an introductory course in Condensed Matter Physics; we will cover superfluidity, superconductivity, and the quantum Hall effect.
         refs: >-
-          Inspired by the professor's notes and by V. Zitoli's notes (Telegram
-          channel).
+          Inspired by the professor's notes and by V. Zitoli's notes (Telegram channel).
 
   - id: basics
     title: Basic Physics and Methods
@@ -262,8 +213,7 @@ sections:
         lang: ENG
         soon: true
         desc: >-
-          Classical mechanics, fluid dynamics, wave theory and something about
-          electricity. Exercises and formulary are in their dedicated sections.
+          These notes include the classical mechanics, fluid dynamics, wave theory and something about electricity. Exercises and formulary are in their dedicated sections.
         refs: >-
           For exercises, the books by F. Massaro and R. Covarelli.
 
@@ -274,10 +224,9 @@ sections:
         updated: 2024-01-22
         url: /files/lecturenotes/MMF2.pdf
         desc: >-
-          An extended table of contents rather than a faithful transcript: key
-          concepts and outlines of the steps, with brief notes on each chapter and
-          a section on the tutoring sessions, useful for the written exam. The raw
-          in-class notes are in the handwritten notes section.
+          This document is an extended table of contents for my lecture notes, rather than a faithful transcript. You can view my raw in-class notes (which are quite rough, informal, and contain a few typos) in the handwritten notes section. Unlike my other notes, this document does not include full mathematical steps or calculations, but focuses solely on key concepts and outlines of the steps to follow. Given the high volume of calculations and the limited descriptive context in the original lectures, these summaries could effectively replace standard notes. I have also included a section with comments on the classroom tutoring sessions; this part is designed to help you quickly review specific types of exercises—especially when preparing for the written exam—and includes brief theoretical summaries.
+        refs: >-
+          The main references are the professor's notes and the text by *Rossetti*.
 
   - id: tools
     title: Computing and Tools
@@ -289,12 +238,9 @@ sections:
         updated: 2026-09-30
         url: /files/lecturenotes/ITIF.pdf
         desc: >-
-          Introduction to Linux-based operating systems and the command line. The
-          final chapter summarizes the commands covered in the course.
+          This course arose from the difficulties students encountered in various computational courses across different master's degree programs, which require the use or development of small programs. The course aims to provide an introduction to using and managing Linux-based OS and to the command-line interface. In the final chapter I've written a summary of the commands covered in the course.
         refs: >-
-          Rewrite of the in-class notes; main source is the professor's notes. A
-          text by William is also indicated, downloadable
-          [here](https://sourceforge.net/projects/linuxcommand/files/TLCL/19.01/).
+          The main source is the professor's notes. A text by William is also indicated, downloadable [here](https://sourceforge.net/projects/linuxcommand/files/TLCL/19.01/).
 
       - id: numalg
         title: Numerical Algorithms for Physics
@@ -303,7 +249,7 @@ sections:
         url: https://github.com/gCembalo/Algoritmi
         url_label: GitHub
         desc: >-
-          Repository for the MSc course *Algoritmi numerici per la fisica*.
+          Repository for the MSc course *Algoritmi numerici per la fisica*. You can also see the GitHub repository dedicated to the exam's project.
         links:
           - label: Exam project
             url: https://github.com/gCembalo/Particles_in_EM_Fields
@@ -314,8 +260,7 @@ sections:
         updated: 2025-09-06
         url: /files/lecturenotes/Feynman.pdf
         desc: >-
-          Short guide to the basic Feynman diagrams needed to start writing notes
-          for a first QFT course, with some advanced examples.
+          Short guide to the basic Feynman diagrams needed to start writing notes for a first QFT course, with some advanced examples.
 
   - id: talks
     title: Presentations and Projects
@@ -327,9 +272,7 @@ sections:
         updated: 2026-07-21
         url: /files/lecturenotes/GraSPA2026_presentation.pdf
         desc: >-
-          Beamer presentation of my BSc thesis at the GraSPA 2026 summer school in
-          Annecy: *Scattering process for Dark Matter particle and Sommerfeld
-          enhancement role*.
+          Beamer presentation of the BSc thesis for the Summer School *GraSPA 2026* in Annecy. The presentation is about *Scattering process for Dark Matter particle and Sommerfeld enhancement role*.
 
   - id: handwritten
     title: Handwritten Notes
