@@ -15,26 +15,11 @@ layout: default
 <div id="main" role="main">
 {% include sidebar.html %}
 
-  <!--<div class="archive">
+  <div class="archive">
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      <h3 class="page__title">{{ page.title }}</h3>
     {% endunless %}
     {{ content }}
-  </div>-->
-<div class="archive">
-{% unless page.header.overlay_color or page.header.overlay_image %}
-<h3 class="page__title">{{ page.title }}</h3>
-<p class="note-meta">
-{%- if c.level %}<span class="note-badge">{{ c.level }}</span>{% endif -%}
-{%- if c.lang %}<span class="note-badge">{{ c.lang }}</span>{% endif -%}
-{%- if upd %}<span class="note-badge">Last update: {{ upd | date: "%B %-d, %Y" }}</span>{% endif -%}
-{%- if c.soon %}<span class="note-badge">coming soon</span>{% endif -%}
-</p>
-{% if c.warning %}<p class="note-warning"><strong>{{ c.warning }}</strong></p>{% endif %}
-{{ c.desc | markdownify }}
-{% if c.links %}<p class="note-links">links: {% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
-{% if c.refs %}<p class="note-badge">References and credits: {{ c.refs }}</p>{% endif %}
-</div>
-{% endfor %}
   </div>
+
 </div>
