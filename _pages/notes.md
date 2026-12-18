@@ -35,33 +35,33 @@ I collect all my lecture notes on this page. The notes are grouped by topic: sta
 ## Overview
 
 <div class="notes-table-wrap">
-    <table class="notes-table">
-    <thead>
-        <tr><th>Course</th><th>Level</th><th>Lang.</th><th>Updated</th><th>Files</th></tr>
-    </thead>
-    <tbody>
-        {%- for sec in site.data.notes.sections -%}
-        <tr class="notes-section-row"><th colspan="5"><a href="#{{ sec.id }}">{{ sec.title }}</a></th></tr>
-        {%- for c in sec.courses -%}
-        {%- assign upd = site.data.notes_dates[c.id] | default: c.updated -%}
-        <tr>
-            <td><a href="#{{ c.id }}">{{ c.title }}</a></td>
-            <td>{{ c.level | default: "-" }}</td>
-            <td>{{ c.lang | default: "-" }}</td>
-            <td>{% if upd %}{{ upd | date: "%b %Y" }}{% else %}-{% endif %}</td>
-            <td>
-                {%- if c.soon -%}
-                <span class="soon">coming soon</span>
-                {%- else -%}
-                <a href="{{ c.url }}">{{ c.url_label | default: "PDF" }}</a>
-                {%- endif -%}
-                {%- for l in c.links %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
-            </td>
-        </tr>
-        {%- endfor -%}
-        {%- endfor -%}
-        </tbody>
-    </table>
+<table class="notes-table">
+<thead>
+<tr><th>Course</th><th>Level</th><th>Lang.</th><th>Updated</th><th>Files</th></tr>
+</thead>
+<tbody>
+{%- for sec in site.data.notes.sections -%}
+<tr class="notes-section-row"><th colspan="5"><a href="#{{ sec.id }}">{{ sec.title }}</a></th></tr>
+{%- for c in sec.courses -%}
+{%- assign upd = site.data.notes_dates[c.id] | default: c.updated -%}
+<tr>
+<td><a href="#{{ c.id }}">{{ c.title }}</a></td>
+<td>{{ c.level | default: "-" }}</td>
+<td>{{ c.lang | default: "-" }}</td>
+<td>{% if upd %}{{ upd | date: "%b %Y" }}{% else %}-{% endif %}</td>
+<td>
+{%- if c.soon -%}
+<span class="soon">coming soon</span>
+{%- else -%}
+<a href="{{ c.url }}">{{ c.url_label | default: "PDF" }}</a>
+{%- endif -%}
+{%- for l in c.links %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
+</td>
+</tr>
+{%- endfor -%}
+{%- endfor -%}
+</tbody>
+</table>
 </div>
 
 {% for sec in site.data.notes.sections %}
@@ -69,20 +69,20 @@ I collect all my lecture notes on this page. The notes are grouped by topic: sta
 
 {% for c in sec.courses %}
 {%- assign upd = site.data.notes_dates[c.id] | default: c.updated %}
-    <div class="note-entry" id="{{ c.id }}">
-        <h3>{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
-        <p class="note-meta">
-            {%- if c.level %}<span class="note-badge">{{ c.level }}</span>{% endif -%}
-            {%- if c.lang %}<span class="note-badge">{{ c.lang }}</span>{% endif -%}
-            {%- if upd %}<span class="note-badge">Last update: {{ upd | date: "%B %-d, %Y" }}</span>{% endif -%}
-            {%- if c.soon %}<span class="note-badge">coming soon</span>{% endif -%}
-        </p>
-        {% if c.warning %}<p class="note-warning"><strong>{{ c.warning }}</strong></p>{% endif %}
-        {{ c.desc | markdownify }}
-        {% if c.links %}<p class="note-links">{% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
-        {% if c.refs %}<details><summary>References and credits</summary>
-        {{ c.refs | markdownify }}
-        </details>{% endif %}
-    </div>
+<div class="note-entry" id="{{ c.id }}">
+<h3>{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+<p class="note-meta">
+{%- if c.level %}<span class="note-badge">{{ c.level }}</span>{% endif -%}
+{%- if c.lang %}<span class="note-badge">{{ c.lang }}</span>{% endif -%}
+{%- if upd %}<span class="note-badge">Last update: {{ upd | date: "%B %-d, %Y" }}</span>{% endif -%}
+{%- if c.soon %}<span class="note-badge">coming soon</span>{% endif -%}
+</p>
+{% if c.warning %}<p class="note-warning"><strong>{{ c.warning }}</strong></p>{% endif %}
+{{ c.desc | markdownify }}
+{% if c.links %}<p class="note-links">{% for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+{% if c.refs %}<details><summary>References and credits</summary>
+{{ c.refs | markdownify }}
+</details>{% endif %}
+</div>
 {% endfor %}
 {% endfor %}
