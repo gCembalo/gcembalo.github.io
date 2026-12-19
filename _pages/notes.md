@@ -1,4 +1,5 @@
 ---
+layout: entries
 permalink: /notes/
 title: "Lecture Notes"
 author_profile: true
