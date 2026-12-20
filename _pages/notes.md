@@ -25,13 +25,9 @@ author_profile: true
 
 I collect all my lecture notes on this page. The notes are grouped by topic: start from the overview table, then read the section of the course you are interested in.
 
-**Disclaimer.** These notes were written by a student for personal use and no professor has reviewed them. They may contain errors and are in no way a substitute for attending lectures: use them as a starting point to write your own notes. You can read the full disclaimer and the purposes of these notes [here](/why/).
+**Disclaimer.** These notes were written by a student for personal use and no professor has reviewed them. They may contain errors and are in no way a substitute for attending lectures: use them as a starting point to write your own notes. You can read the full disclaimer and the purposes of these notes [here](/why/). <br>
 
-<!--<nav class="notes-jump">
-{%- for sec in site.data.notes.sections -%}
-<a href="#{{ sec.id }}">{{ sec.title }}</a>{% unless forloop.last %} · {% endunless %}
-{%- endfor -%}
-</nav>-->
+My advice is to always use this material for comparison—whether you haven't been provided with resources, can't find any, or simply want a backup to make sure you've understood and written things down correctly.
 
 ## Overview
 
