@@ -158,7 +158,7 @@ sections:
         level: MSc
         lang: ENG
         updated: 2026-12-15
-        url: /files/lecturenotes/CFT.pdf
+        url: /files/lecturenotes/CFTAnom.pdf
         desc: >-
           This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, Group Theory, the Path Integral formalism and in general all the courses from the first year in Theoretical Physics are useful. In the first part we focused on *Conformal Field Theory*, which is a topic in part complementary to the other course I attended in the Math department about [Supergravity and CFT/AdS correspondence](/files/lecturenotes/Sugra.pdf); the second part of the course covers Anomalies in Field Theories, and is where the knowledge of QFT become crucial. <br>
 
@@ -172,7 +172,7 @@ sections:
         url: /files/lecturenotes/Sugra.pdf
         warning: These notes contain a huge amount of errors and have not been revised.
         desc: >-
-          This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, and General Relativity. This course is in part complementary to the other course I attended at Math department [CFT and Anomalies](/files/lecturenotes/CFT.pdf). After some mathematical preliminaries, the course covered Supersymmetry, followed by Supergravity, its solutions, and the related geometry, up to the AdS/CFT correspondence.
+          This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, and General Relativity. This course is in part complementary to the other course I attended at Math department [CFT and Anomalies](/files/lecturenotes/CFTAnom.pdf). After some mathematical preliminaries, the course covered Supersymmetry, followed by Supergravity, its solutions, and the related geometry, up to the AdS/CFT correspondence.
 
   - id: stat
     title: Statistical and Condensed Matter Physics
