@@ -118,7 +118,7 @@ sections:
         title: Elementary Particle 1
         level: MSc
         lang: IT
-        updated: 2026-12-15
+        updated: 2026-12-22
         url: /files/lecturenotes/P1.pdf
         desc: >-
           This course aims to trace the entire history of elementary particles with a very experimental approach. The lectures were divided into two parts: the first covers all the theoretical notions taught by Professor Migliore, while the second part covered exercises with Professor Covarelli. Naturally, the theoretical part is what's contained in these notes, while the exercises are in the dedicated section.
@@ -146,8 +146,11 @@ sections:
         title: Cosmology
         level: MSc
         lang: ENG
-        updated: 2026-09-01
+        updated: 2026-12-26
+        #url: /files/lecturenotes/COS.pdf
+        url: /LoadingPage.html
         soon: true
+        warning: These notes are not the complete material to prepare the exam, just a compendium. There are well-written notes by Professor Camera shared on the Campusnet page (a.y. 2026/27), and I used them, along with books, to prepare the exam. You can also find some other notes in the Telegram group chat.
         desc: >-
           This course should be seen as the first serious introduction to Cosmology, or at least that's how it is for a student who chose theoretical exams during their bachelor's degree and Theoretical Physics as their master's degree track.
         refs: >-
@@ -157,7 +160,7 @@ sections:
         title: Conformal Field Theory and Anomalies
         level: MSc
         lang: ENG
-        updated: 2026-12-15
+        updated: 2026-12-24
         url: /files/lecturenotes/CFTAnom.pdf
         desc: >-
           This is a course that I attended at Mathematics department. It assumes some prior knowledge, such as Classical and Quantum Field Theory, Group Theory, the Path Integral formalism and in general all the courses from the first year in Theoretical Physics are useful. In the first part we focused on *Conformal Field Theory*, which is a topic in part complementary to the other course I attended in the Math department about [Supergravity and CFT/AdS correspondence](/files/lecturenotes/Sugra.pdf); the second part of the course covers Anomalies in Field Theories, and is where the knowledge of QFT become crucial. <br>
